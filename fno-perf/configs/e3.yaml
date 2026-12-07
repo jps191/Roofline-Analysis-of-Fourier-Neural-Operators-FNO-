@@ -1,0 +1,9 @@
+experiment: e3
+description: >
+  H2 working-set sweep. C=64, B=4, N=128, FP32, inference; k in {8,16,32}
+  -> 8C^2M = 4.7, 17.8, 69.2 MB per layer vs 6 MiB L2 on the RTX 3090.
+defaults: {N: 128, C: 64, B: 4, n_layers: 4, precision: fp32}
+grid: {k: [8, 16, 32]}
+passes: [inference]
+extra:
+  - {C: 32, k: 8, note: "ADDITION to proposal: 8C^2M = 1.2 MB, extra below-L2 point"}

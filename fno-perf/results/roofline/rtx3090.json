@@ -1,0 +1,54 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "driver_version": "621.24",
+  "gpu_l2_bytes": 6291456,
+  "gpu_sms": 82,
+  "measured_at": "20261207-032124",
+  "method": "NVRTC microbenchmarks (fnoperf/microbench.py)",
+  "dram_GBps": 886.0821512692008,
+  "l2_GBps": 2535.740311817968,
+  "fp32_TFLOPs": 37.78998224346092,
+  "ridge_point_FLOP_per_byte": 42.648395737722,
+  "l2_ridge_point_FLOP_per_byte": 14.902938627957472,
+  "copy_GBps": 829.5696265877174,
+  "practical_gemm_TFLOPs": {
+    "gemm_tf32": 37.60916958345733,
+    "gemm_float16": 69.00363545278576,
+    "gemm_float32": 24.450457214530637
+  },
+  "nominal_table1": {
+    "P_TFLOPs": 35.6,
+    "beta_GBps": 936,
+    "R": 38.0,
+    "L2_MB": 6
+  },
+  "metadata": {
+    "hostname": "DESKTOP-IJ3DDEP",
+    "os": "Windows 11 (10.0.26300)",
+    "python": "3.11.17",
+    "torch": "2.14.1+cu126",
+    "cuda_runtime": "12.6",
+    "cudnn": 91002,
+    "neuraloperator": "2.0.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_cc": "8.6",
+    "gpu_sms": 82,
+    "gpu_mem_bytes": 25769279488,
+    "gpu_l2_bytes": 6291456,
+    "gpu_uuid": "GPU-52d2f3e4-cbec-f976-9fab-23a0389c6f49",
+    "driver_version": "621.24",
+    "driver_model": "WDDM",
+    "display_active": "Enabled",
+    "gpu_max_sm_clock_mhz": "2100",
+    "gpu_max_mem_clock_mhz": "9751",
+    "gpu_power_limit_w": "350.00",
+    "tf32_matmul": false,
+    "tf32_cudnn": true,
+    "float32_matmul_precision": "highest"
+  },
+  "measured_over_nominal": {
+    "P": 1.0615163551533966,
+    "beta": 0.9466689650311975,
+    "R": 1.1223262036242632
+  }
+}

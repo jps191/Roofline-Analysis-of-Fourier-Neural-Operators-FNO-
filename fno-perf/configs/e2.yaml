@@ -1,0 +1,9 @@
+experiment: e2
+description: >
+  H1 grid. N in {64,128,256} x k in {8,16,32} (n_modes 16/32/64), B=4, C=128.
+  FP32 then mixed; inference first, training as secondary check.
+  N=64, k=32 keeps every frequency (boundary case).
+defaults: {B: 4, C: 128, n_layers: 4}
+grid: {N: [64, 128, 256], k: [8, 16, 32]}
+precisions: [fp32, mixed]
+passes: [inference, training]

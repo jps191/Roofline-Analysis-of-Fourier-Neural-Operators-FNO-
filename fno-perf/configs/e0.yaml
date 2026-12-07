@@ -1,0 +1,13 @@
+experiment: e0
+description: >
+  Baseline reproduction of Tu et al. (App. B.4, Fig. 9). neuraloperator 2.0.0
+  Navier-Stokes default (FNO_Medium2d + NavierStokesDatasetConfig): dense weights,
+  n_modes 64x64 (k=32), hidden_channels 64, 4 layers, batch 8, 128x128, channel MLP on.
+  Real NS dataset; PyTorch Profiler top-10 kernels for one training step.
+  Decision (Checkpoint 1): use this default as-is; add one CP-TFNO training profile
+  to explain the dense-vs-TFNO difference with Tu et al.
+defaults: {N: 128, k: 32, C: 64, B: 8, n_layers: 4, precision: fp32}
+precisions: [fp32, mixed]
+passes: [training]
+extra:
+  - {factorization: cp, rank: 1.0, note: "CP-TFNO variant (Tu et al. used CP factorization); rank not stated in paper"}

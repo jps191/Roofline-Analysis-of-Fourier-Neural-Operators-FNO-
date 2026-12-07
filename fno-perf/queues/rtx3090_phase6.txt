@@ -1,0 +1,24 @@
+# Phase 6 on the RTX 3090, in the order the task specifies (H1, then H2, then E1).
+# Timing (CUDA events) runs before profiling for each experiment; they are separate processes.
+# E2 (H1 grid): inference FP32, then mixed; training later as the secondary check
+scripts/run_timing.py --config configs/e2.yaml --pass inference
+scripts/run_profile.py --config configs/e2.yaml --pass inference --precision fp32 --check-nvtx
+scripts/run_profile.py --config configs/e2.yaml --pass inference --precision mixed --check-nvtx
+# E3 (H2 sweep, + C=32 k=8 addition)
+scripts/run_timing.py --config configs/e3.yaml
+scripts/run_profile.py --config configs/e3.yaml --check-nvtx
+# E1 one-factor sweeps (E4 = its precision subset), inference
+scripts/run_timing.py --config configs/e1.yaml --pass inference
+scripts/run_profile.py --config configs/e1.yaml --pass inference --check-nvtx
+# E0 (Phase 4): Tu et al. reproduction on the real NS 128 dataset (md5-verified, added 05:10)
+scripts/run_e0.py --precision fp32 --data-root E:/data/navier_stokes
+scripts/run_e0.py --precision mixed --data-root E:/data/navier_stokes
+scripts/run_e0.py --precision fp32 --factorization cp --data-root E:/data/navier_stokes
+# rank 1.0 CP = rank ~38k -> 5.2 GB B x R x M intermediate, OOM (recorded). Rerun at the library's TFNO default rank 0.1 (added 06:45, flagged for review)
+scripts/run_e0.py --precision fp32 --factorization cp --rank 0.1 --data-root E:/data/navier_stokes
+# Training passes (secondary check)
+scripts/run_timing.py --config configs/e2.yaml --pass training
+scripts/run_profile.py --config configs/e2.yaml --pass training --precision fp32
+scripts/run_profile.py --config configs/e2.yaml --pass training --precision mixed
+scripts/run_timing.py --config configs/e1.yaml --pass training
+scripts/run_profile.py --config configs/e1.yaml --pass training

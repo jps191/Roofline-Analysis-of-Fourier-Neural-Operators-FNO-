@@ -1,0 +1,32 @@
+# Phase 6 on the RTX 2070 (same PC as the 3090, card swapped). Same jobs as queues/rtx3090_phase6.txt, plus:
+#  - environment capture and measured ceilings first (results/roofline/rtx2070.json),
+#  - the Tu et al.-configuration E0 runs (decision 4, 2026-12-07),
+#  - minus the 2.0.0 'factorized' CP rank 1.0 E0 job (a configuration error on the 3090, not a measurement).
+# 8 GB VRAM: the largest configs may OOM; those are recorded as status=OOM rows, not shrunk.
+# Turing has no TF32: the tf32 runs execute as FP32 and serve as a control.
+# Analysis afterwards: python scripts/run_analysis.py --gpu rtx2070
+scripts/capture_env.py
+scripts/run_roofline.py
+# E2 (H1 grid)
+scripts/run_timing.py --config configs/e2.yaml --pass inference
+scripts/run_profile.py --config configs/e2.yaml --pass inference --precision fp32 --check-nvtx
+scripts/run_profile.py --config configs/e2.yaml --pass inference --precision mixed --check-nvtx
+# E3 (H2 sweep, + C=32 k=8 addition)
+scripts/run_timing.py --config configs/e3.yaml
+scripts/run_profile.py --config configs/e3.yaml --check-nvtx
+# E1 one-factor sweeps (E4 = its precision subset), inference
+scripts/run_timing.py --config configs/e1.yaml --pass inference
+scripts/run_profile.py --config configs/e1.yaml --pass inference --check-nvtx
+# E0: headline = Tu et al.'s configuration (0.3.0 defaults, CP rank 1.0 reconstructed, no padding per Fig. 9)
+scripts/run_e0.py --preset tu2023 --factorization cp --domain-padding 0 --precision fp32 --data-root E:/data/navier_stokes
+scripts/run_e0.py --preset tu2023 --domain-padding 0 --precision fp32 --data-root E:/data/navier_stokes
+# E0: the library today (2.0.0 FNO_Medium2d) and the CP rank 0.1 supplementary row
+scripts/run_e0.py --precision fp32 --data-root E:/data/navier_stokes
+scripts/run_e0.py --precision mixed --data-root E:/data/navier_stokes
+scripts/run_e0.py --precision fp32 --factorization cp --rank 0.1 --data-root E:/data/navier_stokes
+# Training passes
+scripts/run_timing.py --config configs/e2.yaml --pass training
+scripts/run_profile.py --config configs/e2.yaml --pass training --precision fp32
+scripts/run_profile.py --config configs/e2.yaml --pass training --precision mixed
+scripts/run_timing.py --config configs/e1.yaml --pass training
+scripts/run_profile.py --config configs/e1.yaml --pass training

@@ -1,0 +1,4 @@
+experiment: smoke
+description: Small end-to-end harness check (timing + nsys + ncu + parsed rows). Not an experiment.
+defaults: {N: 64, k: 8, C: 32, B: 4, n_layers: 4, precision: fp32}
+passes: [inference, training]

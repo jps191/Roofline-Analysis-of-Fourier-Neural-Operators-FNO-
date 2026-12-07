@@ -1,0 +1,15 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 27112 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Disconnected from process 27112
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","dram__bytes_read.sum","byte","19,001,600"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","dram__bytes_write.sum","byte","3,414,784"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed","%","39.07"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","gpu__time_duration.sum","ns","67,456"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","lts__t_bytes.sum","byte","20,351,392"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","sm__inst_executed_pipe_tensor_op_hmma.sum","inst","0"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","sm__throughput.avg.pct_of_peak_sustained_elapsed","%","60.14"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","smsp__sass_thread_inst_executed_op_fadd_pred_on.sum","inst","0"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","smsp__sass_thread_inst_executed_op_ffma_pred_on.sum","inst","574,881,792"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","smsp__sass_thread_inst_executed_op_fmul_pred_on.sum","inst","4,456,448"
+"0","27112","python.exe","127.0.0.1","ampere_cgemm_64x64_nn","1","7","(256, 1, 1)","(1, 1, 544)","0","8.6","Command line profiler metrics","smsp__sass_thread_inst_executed_op_hfma_pred_on.sum","inst","0"

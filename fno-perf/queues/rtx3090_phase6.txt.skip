@@ -1,0 +1,1 @@
+scripts/run_e0.py --precision fp32 --factorization cp --data-root E:/data/navier_stokes

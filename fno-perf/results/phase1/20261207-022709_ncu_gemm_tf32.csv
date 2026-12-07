@@ -1,0 +1,4 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 10816 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Disconnected from process 10816
+==WARNING== No kernels were profiled.

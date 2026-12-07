@@ -1,0 +1,6 @@
+experiment: pilot
+description: >
+  Phase 5 pilot / Checkpoint 2 cost measurement: one fully profiled E2 configuration
+  (N=256, k=32, C=128, B=4, FP32, inference). Stored separately from E2.
+defaults: {N: 256, k: 32, C: 128, B: 4, n_layers: 4, precision: fp32}
+passes: [inference]

@@ -1,0 +1,362 @@
+[2026-12-07T03:24:18] START phase6_queue
+python scripts/run_queue.py queues/rtx3090_phase6.txt
+
+[queue] 2026-12-07 03:24:18  job 1/12: scripts/run_timing.py --config configs/e2.yaml --pass inference
+[timing] 18 runs -> E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\e2\timing.csv
+  [1/18] N64_k8_C128_B4_L4_fp32_inf: 3.923 ms (IQR 2.1%, drift -1.1%, peak 154 MiB)
+  [2/18] N64_k8_C128_B4_L4_mixed_inf: 4.967 ms (IQR 1.9%, drift -0.7%, peak 145 MiB)
+  [3/18] N64_k16_C128_B4_L4_fp32_inf: 4.439 ms (IQR 0.9%, drift -1.2%, peak 401 MiB)
+  [4/18] N64_k16_C128_B4_L4_mixed_inf: 4.889 ms (IQR 2.0%, drift +6.9%, peak 393 MiB)
+  [5/18] N64_k32_C128_B4_L4_fp32_inf: 10.424 ms (IQR 0.1%, drift -0.1%, peak 1394 MiB)
+  [6/18] N64_k32_C128_B4_L4_mixed_inf: 22.004 ms (IQR 0.6%, drift +0.6%, peak 1381 MiB)
+  [7/18] N128_k8_C128_B4_L4_fp32_inf: 7.624 ms (IQR 0.5%, drift -0.0%, peak 371 MiB)
+  [8/18] N128_k8_C128_B4_L4_mixed_inf: 7.274 ms (IQR 0.7%, drift +0.7%, peak 337 MiB)
+  [9/18] N128_k16_C128_B4_L4_fp32_inf: 9.593 ms (IQR 0.3%, drift +0.1%, peak 571 MiB)
+  [10/18] N128_k16_C128_B4_L4_mixed_inf: 9.345 ms (IQR 0.4%, drift +0.2%, peak 537 MiB)
+  [11/18] N128_k32_C128_B4_L4_fp32_inf: 15.577 ms (IQR 0.1%, drift +0.0%, peak 1538 MiB)
+  [12/18] N128_k32_C128_B4_L4_mixed_inf: 26.898 ms (IQR 0.5%, drift +0.5%, peak 1502 MiB)
+  [13/18] N256_k8_C128_B4_L4_fp32_inf: 27.421 ms (IQR 0.1%, drift +0.2%, peak 1241 MiB)
+  [14/18] N256_k8_C128_B4_L4_mixed_inf: 26.028 ms (IQR 0.2%, drift +0.2%, peak 1105 MiB)
+  [15/18] N256_k16_C128_B4_L4_fp32_inf: 29.439 ms (IQR 0.1%, drift +0.0%, peak 1441 MiB)
+  [16/18] N256_k16_C128_B4_L4_mixed_inf: 28.316 ms (IQR 0.3%, drift +0.2%, peak 1305 MiB)
+  [17/18] N256_k32_C128_B4_L4_fp32_inf: 35.436 ms (IQR 0.1%, drift +0.1%, peak 2223 MiB)
+  [18/18] N256_k32_C128_B4_L4_mixed_inf: 45.957 ms (IQR 0.3%, drift +0.3%, peak 2089 MiB)
+[queue] exit 0 after 3.2 min
+
+[queue] 2026-12-07 03:27:27  job 2/12: scripts/run_profile.py --config configs/e2.yaml --pass inference --precision fp32 --check-nvtx
+[profile] 9 runs, experiment e2
+  [1/9] N64_k8_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 2374.5 us (IQR 18.7); wall 288.6s {'nsys': 6.5623414516448975, 'nsys_check': 6.19077205657959, 'ncu_A_app_bytes': 18.382657766342163, 'ncu_B_kernel_counts': 191.6230616569519} -> components.csv
+  [2/9] N64_k16_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 4403.7 us (IQR 4.2); wall 292.1s {'nsys': 6.759371995925903, 'nsys_check': 6.491772174835205, 'ncu_A_app_bytes': 18.41889452934265, 'ncu_B_kernel_counts': 197.41089797019958} -> components.csv
+  [3/9] N64_k32_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 10264.4 us (IQR 9.8); wall 299.7s {'nsys': 8.30125880241394, 'nsys_check': 7.7279133796691895, 'ncu_A_app_bytes': 19.593857049942017, 'ncu_B_kernel_counts': 199.98009872436523} -> components.csv
+  [4/9] N128_k8_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 7446.1 us (IQR 7.4); wall 299.5s {'nsys': 6.748091220855713, 'nsys_check': 6.206230401992798, 'ncu_A_app_bytes': 18.414266109466553, 'ncu_B_kernel_counts': 201.41052389144897} -> components.csv
+  [5/9] N128_k16_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 9437.1 us (IQR 7.9); wall 301.9s {'nsys': 6.981763601303101, 'nsys_check': 6.4887166023254395, 'ncu_A_app_bytes': 18.41028094291687, 'ncu_B_kernel_counts': 203.63945603370667} -> components.csv
+  [6/9] N128_k32_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 15387.1 us (IQR 11.7); wall 310.8s {'nsys': 8.624792337417603, 'nsys_check': 7.828634977340698, 'ncu_A_app_bytes': 19.532363653182983, 'ncu_B_kernel_counts': 208.23580622673035} -> components.csv
+  [7/9] N256_k8_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 27243.6 us (IQR 53.8); wall 307.4s {'nsys': 7.78393030166626, 'nsys_check': 6.457643508911133, 'ncu_A_app_bytes': 18.83668804168701, 'ncu_B_kernel_counts': 208.96413040161133} -> components.csv
+  [8/9] N256_k16_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 29256.7 us (IQR 52.8); wall 310.0s {'nsys': 8.278696298599243, 'nsys_check': 6.749856948852539, 'ncu_A_app_bytes': 18.846604824066162, 'ncu_B_kernel_counts': 210.3664906024933} -> components.csv
+  [9/9] N256_k32_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 35270.4 us (IQR 48.3); wall 320.6s {'nsys': 9.86803936958313, 'nsys_check': 8.049549102783203, 'ncu_A_app_bytes': 20.017646551132202, 'ncu_B_kernel_counts': 216.85021448135376} -> components.csv
+[queue] exit 0 after 45.6 min
+
+[queue] 2026-12-07 04:13:02  job 3/12: scripts/run_profile.py --config configs/e2.yaml --pass inference --precision mixed --check-nvtx
+[profile] 9 runs, experiment e2
+  [1/9] N64_k8_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 2367.7 us (IQR 3.1); wall 353.5s {'nsys': 6.979689836502075, 'nsys_check': 6.478928804397583, 'ncu_A_app_bytes': 21.03544282913208, 'ncu_B_kernel_counts': 237.38917112350464} -> components.csv
+  [2/9] N64_k16_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 4596.0 us (IQR 185.4); wall 357.0s {'nsys': 7.189400911331177, 'nsys_check': 6.514433860778809, 'ncu_A_app_bytes': 21.16499948501587, 'ncu_B_kernel_counts': 241.1564531326294} -> components.csv
+  [3/9] N64_k32_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 21769.5 us (IQR 4.6); wall 364.9s {'nsys': 9.10580062866211, 'nsys_check': 7.748651504516602, 'ncu_A_app_bytes': 21.097877979278564, 'ncu_B_kernel_counts': 242.29003763198853} -> components.csv
+  [4/9] N128_k8_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 7145.4 us (IQR 103.0); wall 365.4s {'nsys': 6.986068964004517, 'nsys_check': 6.195014953613281, 'ncu_A_app_bytes': 22.22614574432373, 'ncu_B_kernel_counts': 248.83905673027039} -> components.csv
+  [5/9] N128_k16_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 9132.5 us (IQR 85.6); wall 364.6s {'nsys': 7.2937304973602295, 'nsys_check': 6.536221265792847, 'ncu_A_app_bytes': 21.89349365234375, 'ncu_B_kernel_counts': 247.6500825881958} -> components.csv
+  [6/9] N128_k32_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 26680.9 us (IQR 10.2); wall 372.3s {'nsys': 9.409917116165161, 'nsys_check': 8.049357175827026, 'ncu_A_app_bytes': 21.90813946723938, 'ncu_B_kernel_counts': 251.68068194389343} -> components.csv
+  [7/9] N256_k8_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 25835.9 us (IQR 105.0); wall 371.6s {'nsys': 8.104520797729492, 'nsys_check': 6.50609016418457, 'ncu_A_app_bytes': 21.9122953414917, 'ncu_B_kernel_counts': 253.5358624458313} -> components.csv
+  [8/9] N256_k16_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 28114.9 us (IQR 77.8); wall 372.6s {'nsys': 8.61505126953125, 'nsys_check': 6.772123098373413, 'ncu_A_app_bytes': 21.908710718154907, 'ncu_B_kernel_counts': 253.81808972358704} -> components.csv
+  [9/9] N256_k32_C128_B4_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 45690.6 us (IQR 115.8); wall 378.9s {'nsys': 10.768986463546753, 'nsys_check': 8.097199201583862, 'ncu_A_app_bytes': 21.915194749832153, 'ncu_B_kernel_counts': 257.1746587753296} -> components.csv
+[queue] exit 0 after 55.1 min
+
+[queue] 2026-12-07 05:08:06  job 4/15: scripts/run_timing.py --config configs/e3.yaml
+[timing] 4 runs -> E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\e3\timing.csv
+  [1/4] N128_k8_C64_B4_L4_fp32_inf: 3.948 ms (IQR 2.0%, drift +0.7%, peak 171 MiB)
+  [2/4] N128_k16_C64_B4_L4_fp32_inf: 4.134 ms (IQR 1.0%, drift -1.2%, peak 225 MiB)
+  [3/4] N128_k32_C64_B4_L4_fp32_inf: 5.339 ms (IQR 0.4%, drift -0.1%, peak 443 MiB)
+  [4/4] N128_k8_C32_B4_L4_fp32_inf: 3.993 ms (IQR 1.8%, drift -0.6%, peak 85 MiB)
+[queue] exit 0 after 0.4 min
+
+[queue] 2026-12-07 05:08:31  job 5/15: scripts/run_profile.py --config configs/e3.yaml --check-nvtx
+[profile] 4 runs, experiment e3
+  [1/4] N128_k8_C64_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 3628.0 us (IQR 4.4); wall 296.7s {'nsys': 6.523824214935303, 'nsys_check': 6.235803842544556, 'ncu_A_app_bytes': 18.422987461090088, 'ncu_B_kernel_counts': 197.96133589744568} -> components.csv
+  [2/4] N128_k16_C64_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 4046.9 us (IQR 90.3); wall 296.3s {'nsys': 6.5264506340026855, 'nsys_check': 6.196263313293457, 'ncu_A_app_bytes': 18.41328239440918, 'ncu_B_kernel_counts': 198.62992072105408} -> components.csv
+  [3/4] N128_k32_C64_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 5179.6 us (IQR 68.4); wall 299.5s {'nsys': 6.997051239013672, 'nsys_check': 6.515697717666626, 'ncu_A_app_bytes': 18.39919686317444, 'ncu_B_kernel_counts': 201.61482429504395} -> components.csv
+  [4/4] N128_k8_C32_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 1734.7 us (IQR 3.0); wall 288.0s {'nsys': 6.524559497833252, 'nsys_check': 6.168156385421753, 'ncu_A_app_bytes': 18.35668444633484, 'ncu_B_kernel_counts': 190.77396273612976} -> components.csv
+[queue] exit 0 after 19.7 min
+
+[queue] 2026-12-07 05:28:15  job 6/15: scripts/run_timing.py --config configs/e1.yaml --pass inference
+[timing] 12 runs -> E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\e1\timing.csv
+  [1/12] N128_k32_C64_B8_L4_fp32_inf: 8.807 ms (IQR 0.5%, drift +0.3%, peak 563 MiB)
+  [2/12] N64_k32_C64_B8_L4_fp32_inf: 3.744 ms (IQR 2.9%, drift -3.4%, peak 404 MiB)
+  [3/12] N256_k32_C64_B8_L4_fp32_inf: 28.340 ms (IQR 0.3%, drift +0.2%, peak 1432 MiB)
+  [4/12] N128_k8_C64_B8_L4_fp32_inf: 7.078 ms (IQR 0.5%, drift +0.1%, peak 316 MiB)
+  [5/12] N128_k16_C64_B8_L4_fp32_inf: 7.524 ms (IQR 0.7%, drift -0.1%, peak 370 MiB)
+  [6/12] N128_k32_C32_B8_L4_fp32_inf: 4.047 ms (IQR 1.0%, drift -0.1%, peak 219 MiB)
+  [7/12] N128_k32_C128_B8_L4_fp32_inf: 22.458 ms (IQR 0.1%, drift -0.1%, peak 1750 MiB)
+  [8/12] N128_k32_C64_B4_L4_fp32_inf: 5.343 ms (IQR 0.6%, drift -0.6%, peak 443 MiB)
+  [9/12] N128_k32_C64_B16_L4_fp32_inf: 15.612 ms (IQR 0.2%, drift +0.0%, peak 856 MiB)
+  [10/12] N128_k32_C64_B64_L4_fp32_inf: 57.495 ms (IQR 0.1%, drift +0.1%, peak 2592 MiB)
+  [11/12] N128_k32_C64_B8_L4_tf32_inf: 8.554 ms (IQR 0.3%, drift -0.0%, peak 563 MiB)
+  [12/12] N128_k32_C64_B8_L4_mixed_inf: 10.340 ms (IQR 0.7%, drift +0.2%, peak 528 MiB)
+[queue] exit 0 after 1.9 min
+
+[queue] 2026-12-07 05:30:08  job 7/15: scripts/run_profile.py --config configs/e1.yaml --pass inference --check-nvtx
+[profile] 12 runs, experiment e1
+  [1/12] N128_k32_C64_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 8657.2 us (IQR 25.6); wall 302.8s {'nsys': 7.258543014526367, 'nsys_check': 6.480727910995483, 'ncu_A_app_bytes': 18.429093837738037, 'ncu_B_kernel_counts': 203.1693410873413} -> components.csv
+  [2/12] N64_k32_C64_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 3611.3 us (IQR 3.8); wall 284.9s {'nsys': 6.806895732879639, 'nsys_check': 6.519232749938965, 'ncu_A_app_bytes': 13.758390188217163, 'ncu_B_kernel_counts': 194.3606414794922} -> components.csv
+  [3/12] N256_k32_C64_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 28114.2 us (IQR 55.8); wall 307.2s {'nsys': 8.349023580551147, 'nsys_check': 6.773200988769531, 'ncu_A_app_bytes': 19.57503652572632, 'ncu_B_kernel_counts': 206.69503784179688} -> components.csv
+  [4/12] N128_k8_C64_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 6980.7 us (IQR 7.9); wall 297.5s {'nsys': 6.810513496398926, 'nsys_check': 6.243607759475708, 'ncu_A_app_bytes': 18.39659571647644, 'ncu_B_kernel_counts': 200.05924320220947} -> components.csv
+  [5/12] N128_k16_C64_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 7358.3 us (IQR 17.3); wall 298.3s {'nsys': 6.790553569793701, 'nsys_check': 6.2276270389556885, 'ncu_A_app_bytes': 18.383394956588745, 'ncu_B_kernel_counts': 201.15060877799988} -> components.csv
+  [6/12] N128_k32_C32_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 3880.2 us (IQR 62.0); wall 284.2s {'nsys': 6.488253593444824, 'nsys_check': 5.945199728012085, 'ncu_A_app_bytes': 18.39593815803528, 'ncu_B_kernel_counts': 190.0761420726776} -> components.csv
+  [7/12] N128_k32_C128_B8_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 22250.1 us (IQR 33.0); wall 310.7s {'nsys': 8.856161117553711, 'nsys_check': 7.760584354400635, 'ncu_A_app_bytes': 19.549352645874023, 'ncu_B_kernel_counts': 208.19822192192078} -> components.csv
+  [8/12] N128_k32_C64_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 5223.0 us (IQR 57.0); wall 299.0s {'nsys': 6.748980760574341, 'nsys_check': 6.506747484207153, 'ncu_A_app_bytes': 18.381767749786377, 'ncu_B_kernel_counts': 201.60415935516357} -> components.csv
+  [9/12] N128_k32_C64_B16_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 15402.3 us (IQR 17.1); wall 301.9s {'nsys': 7.253004789352417, 'nsys_check': 6.4766716957092285, 'ncu_A_app_bytes': 18.38339638710022, 'ncu_B_kernel_counts': 203.92950248718262} -> components.csv
+  [10/12] N128_k32_C64_B64_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 57300.8 us (IQR 35.9); wall 317.1s {'nsys': 10.129826545715332, 'nsys_check': 7.029088735580444, 'ncu_A_app_bytes': 20.733611345291138, 'ncu_B_kernel_counts': 213.19481801986694} -> components.csv
+  [11/12] N128_k32_C64_B8_L4_tf32_inf
+    rule-3 kernel-list check: identical
+    layer 8395.1 us (IQR 4.8); wall 276.2s {'nsys': 7.023094415664673, 'nsys_check': 6.4617760181427, 'ncu_A_app_bytes': 13.786672592163086, 'ncu_B_kernel_counts': 187.5996642112732} -> components.csv
+  [12/12] N128_k32_C64_B8_L4_mixed_inf
+    rule-3 kernel-list check: identical
+    layer 10082.9 us (IQR 8.9); wall 362.2s {'nsys': 7.267679929733276, 'nsys_check': 6.760366201400757, 'ncu_A_app_bytes': 21.90804362297058, 'ncu_B_kernel_counts': 245.71677803993225} -> components.csv
+[queue] exit 0 after 60.8 min
+
+[queue] 2026-12-07 06:30:53  job 8/15: scripts/run_e0.py --precision fp32 --data-root E:/data/navier_stokes
+Loading test db for resolution 128 with 16 samples 
+C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\nn\modules\module.py:1794: UserWarning: FNO.forward() received unexpected keyword arguments: ['y']. These arguments will be ignored.
+  return forward_call(*args, **kwargs)
+E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py:120: UserWarning: H1Loss.__call__() received unexpected keyword arguments: ['x']. These arguments will be ignored.
+  loss = loss_fn(out, **sample)
+[e0] ns128_dense_fp32_B8: 50.33 ms of kernels per step; top-10 = 63.2% of kernel time
+   1  32.7% (top10)  20.7% (all)   1/step  Optimizer.step#AdamW.step
+   2  13.8% (top10)   8.7% (all)  15/step  _Z17wgrad_alg0_engineIfLi128ELi5ELi5ELi3ELi3ELi3ELb0ELi512EEviiiPKT_iPS0_S2_18kernel_grad_paramsyifiiii
+   3  10.1% (top10)   6.4% (all)  40/step  _ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0_23direct_copy_kernel_cudaERNS
+   4   8.3% (top10)   5.2% (all)  12/step  _ZN2at6native29vectorized_elementwise_kernelILi2ENS0_15CUDAFunctor_addIN3c107complexIfEEEESt5arrayIPcLy3EELb0E
+   5   7.2% (top10)   4.5% (all)  16/step  _ZN2at6native29vectorized_elementwise_kernelILi2ENS0_13AUnaryFunctorIN3c107complexIfEES5_S5_NS0_15binary_inter
+   6   6.4% (top10)   4.0% (all)   4/step  _ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0_16conj_kernel_cudaERNS_18Tens
+   7   6.3% (top10)   4.0% (all)  22/step  _ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastINS0_15CUDAFunctor_addIfEEEEvRNS_18Te
+   8   5.2% (top10)   3.3% (all)  12/step  _ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_26GeluBackwardCUDAKernelImplERNS_18TensorIteratorBaseE
+   9   5.1% (top10)   3.2% (all)  15/step  _5x_cudnn_ampere_scudnn_128x64_stridedB_small_nn_v1
+  10   5.1% (top10)   3.2% (all) 135/step  _ZN2at6native29vectorized_elementwise_kernelILi4ENS0_15CUDAFunctor_addIfEESt5arrayIPcLy3EELb0EEEviT0_T1_
+[queue] exit 0 after 0.2 min
+
+[queue] 2026-12-07 06:31:04  job 9/15: scripts/run_e0.py --precision mixed --data-root E:/data/navier_stokes
+Loading test db for resolution 128 with 16 samples 
+C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\nn\modules\module.py:1794: UserWarning: FNO.forward() received unexpected keyword arguments: ['y']. These arguments will be ignored.
+  return forward_call(*args, **kwargs)
+C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\neuralop\layers\spectral_convolution.py:428: UserWarning: ComplexHalf support is experimental and many operators don't support it yet. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\EmptyTensor.cpp:55.)
+  x = torch.fft.rfftn(x, norm=self.fft_norm, dim=fft_dims)
+E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py:118: UserWarning: H1Loss.__call__() received unexpected keyword arguments: ['x']. These arguments will be ignored.
+  loss = loss_fn(out, **sample)
+[e0] ns128_dense_mixed_B8: 52.18 ms of kernels per step; top-10 = 63.2% of kernel time
+   1  31.4% (top10)  19.9% (all)   1/step  Optimizer.step#AdamW.step
+   2  26.2% (top10)  16.6% (all)   6/step  _ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0_23direct_copy_kernel_cudaERNS
+   3   9.6% (top10)   6.1% (all)  36/step  _ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastIZZZNS0_23direct_copy_kernel_cudaERNS
+   4   8.0% (top10)   5.1% (all)  12/step  _ZN2at6native29vectorized_elementwise_kernelILi2ENS0_15CUDAFunctor_addIN3c107complexIfEEEESt5arrayIPcLy3EELb0E
+   5   6.2% (top10)   3.9% (all)  14/step  _ZN2at6native29vectorized_elementwise_kernelILi2ENS0_13AUnaryFunctorIN3c107complexIfEES5_S5_NS0_15binary_inter
+   6   5.8% (top10)   3.7% (all)  57/step  _ZN2at6native29vectorized_elementwise_kernelILi4EZNS0_24float16_copy_kernel_cudaERNS_18TensorIteratorBaseEEUlf
+   7   3.9% (top10)   2.4% (all)   4/step  addcmul_vectorized2_kernel
+   8   3.3% (top10)   2.1% (all)  40/step  _ZN2at6native27unrolled_elementwise_kernelIZZZNS0_23direct_copy_kernel_cudaERNS_18TensorIteratorBaseEENKUlvE1_
+   9   3.0% (top10)   1.9% (all)   4/step  _ZN2at6native29vectorized_elementwise_kernelILi2ENS0_13BinaryFunctorIN3c107complexIfEES5_S5_NS0_15binary_inter
+  10   2.6% (top10)   1.6% (all)  21/step  _ZN2at6native18elementwise_kernelILi128ELi4EZNS0_22gpu_kernel_impl_nocastINS0_15CUDAFunctor_addIN3c104HalfEEEE
+[queue] exit 0 after 0.2 min
+
+[queue] 2026-12-07 06:31:17  job 10/15: scripts/run_e0.py --precision fp32 --factorization cp --data-root E:/data/navier_stokes
+Loading test db for resolution 128 with 16 samples 
+C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\nn\modules\module.py:1794: UserWarning: FNO.forward() received unexpected keyword arguments: ['y']. These arguments will be ignored.
+  return forward_call(*args, **kwargs)
+E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py:120: UserWarning: H1Loss.__call__() received unexpected keyword arguments: ['x']. These arguments will be ignored.
+  loss = loss_fn(out, **sample)
+[W1207 06:32:01.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5198839808 bytes (free: 0, total: 25769279488).
+[W1207 06:32:03.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 5198839808 bytes (free: 0, total: 25769279488).
+Traceback (most recent call last):
+  File "E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py", line 177, in <module>
+    main()
+  File "E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py", line 126, in main
+    step(b)
+  File "E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py", line 121, in step
+    loss.backward()
+  File "C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.84 GiB. GPU 0 has a total capacity of 24.00 GiB of which 0 bytes is free. Process 24324 has 17179869184.00 GiB memory in use. Process 1612 has 17179869184.00 GiB memory in use. Process 10072 has 17179869184.00 GiB memory in use. Process 22256 has 17179869184.00 GiB memory in use. Process 22996 has 17179869184.00 GiB memory in use. Process 11440 has 17179869184.00 GiB memory in use. Process 14636 has 17179869184.00 GiB memory in use. Process 11832 has 17179869184.00 GiB memory in use. Process 13384 has 17179869184.00 GiB memory in use. Process 26616 has 17179869184.00 GiB memory in use. Process 6408 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 47.05 GiB is allocated by PyTorch, and 2.59 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[queue] exit 1 after 0.8 min
+
+[queue] 2026-12-07 06:32:07  job 11/15: scripts/run_timing.py --config configs/e2.yaml --pass training
+[timing] 18 runs -> E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\e2\timing.csv
+  [1/18] N64_k8_C128_B4_L4_fp32_tra: 10.279 ms (IQR 1.1%, drift +0.0%, peak 446 MiB)
+  [2/18] N64_k8_C128_B4_L4_mixed_tra: 13.921 ms (IQR 0.9%, drift -0.6%, peak 465 MiB)
+  [3/18] N64_k16_C128_B4_L4_fp32_tra: 17.595 ms (IQR 0.4%, drift +0.4%, peak 1395 MiB)
+  [4/18] N64_k16_C128_B4_L4_mixed_tra: 24.794 ms (IQR 0.6%, drift -0.1%, peak 1395 MiB)
+  [5/18] N64_k32_C128_B4_L4_fp32_tra: 53.167 ms (IQR 0.1%, drift +0.4%, peak 5315 MiB)
+  [6/18] N64_k32_C128_B4_L4_mixed_tra: 93.213 ms (IQR 1.3%, drift -0.3%, peak 5315 MiB)
+  [7/18] N128_k8_C128_B4_L4_fp32_tra: 22.699 ms (IQR 0.3%, drift +0.1%, peak 1022 MiB)
+  [8/18] N128_k8_C128_B4_L4_mixed_tra: 22.443 ms (IQR 0.5%, drift +0.1%, peak 1040 MiB)
+  [9/18] N128_k16_C128_B4_L4_fp32_tra: 31.978 ms (IQR 0.3%, drift +0.3%, peak 1677 MiB)
+  [10/18] N128_k16_C128_B4_L4_mixed_tra: 38.249 ms (IQR 0.2%, drift -0.0%, peak 1742 MiB)
+  [11/18] N128_k32_C128_B4_L4_fp32_tra: 67.748 ms (IQR 0.2%, drift +0.2%, peak 5363 MiB)
+  [12/18] N128_k32_C128_B4_L4_mixed_tra: 106.454 ms (IQR 0.6%, drift +0.4%, peak 5363 MiB)
+  [13/18] N256_k8_C128_B4_L4_fp32_tra: 78.683 ms (IQR 0.2%, drift +0.1%, peak 3328 MiB)
+  [14/18] N256_k8_C128_B4_L4_mixed_tra: 76.396 ms (IQR 0.2%, drift +0.1%, peak 3348 MiB)
+  [15/18] N256_k16_C128_B4_L4_fp32_tra: 88.165 ms (IQR 0.2%, drift +0.2%, peak 3982 MiB)
+  [16/18] N256_k16_C128_B4_L4_mixed_tra: 92.161 ms (IQR 0.2%, drift +0.0%, peak 4050 MiB)
+  [17/18] N256_k32_C128_B4_L4_fp32_tra: 124.265 ms (IQR 0.2%, drift +0.2%, peak 6549 MiB)
+  [18/18] N256_k32_C128_B4_L4_mixed_tra: 159.661 ms (IQR 0.3%, drift +0.2%, peak 6799 MiB)
+[queue] exit 0 after 7.8 min
+
+[queue] 2026-12-07 06:39:56  job 12/16: scripts/run_e0.py --precision fp32 --factorization cp --rank 0.1 --data-root E:/data/navier_stokes
+Loading test db for resolution 128 with 16 samples 
+C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\Lib\site-packages\torch\nn\modules\module.py:1794: UserWarning: FNO.forward() received unexpected keyword arguments: ['y']. These arguments will be ignored.
+  return forward_call(*args, **kwargs)
+E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\run_e0.py:120: UserWarning: H1Loss.__call__() received unexpected keyword arguments: ['x']. These arguments will be ignored.
+  loss = loss_fn(out, **sample)
+[e0] ns128_tfno-cp-r0.1_fp32_B8: 125.03 ms of kernels per step; top-10 = 81.7% of kernel time
+   1  34.0% (top10)  27.7% (all)  32/step  mul                        _ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastINS0_13
+   2  13.1% (top10)  10.7% (all)   8/step  complex GEMM               ampere_cgemm_64x32_nn
+   3  11.0% (top10)   9.0% (all)  40/step  copy complex<float>        _ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0
+   4   6.9% (top10)   5.7% (all)   4/step  complex GEMM               ampere_cgemm_64x32_nc
+   5   6.9% (top10)   5.6% (all)   4/step  complex GEMM               ampere_cgemm_64x32_nt
+   6   6.9% (top10)   5.6% (all)   4/step  complex GEMM               ampere_cgemm_64x32_tn
+   7   6.8% (top10)   5.6% (all)   4/step  complex GEMM               ampere_cgemm_64x32_cn
+   8   5.6% (top10)   4.6% (all)  52/step  conj (complex backward)    _ZN2at6native29vectorized_elementwise_kernelILi2EZZZNS0_16conj_kernel_cudaERNS_1
+   9   4.5% (top10)   3.7% (all)  12/step  reduction                  _ZN2at6native13reduce_kernelILi512ELi1ENS0_8ReduceOpIN3c107complexIfEENS0_14func
+  10   4.3% (top10)   3.5% (all)  15/step  cuDNN conv weight-grad     _Z17wgrad_alg0_engineIfLi128ELi5ELi5ELi3ELi3ELi3ELb0ELi512EEviiiPKT_iPS0_S2_18ke
+[queue] exit 0 after 0.2 min
+
+[queue] 2026-12-07 06:40:07  job 13/16: scripts/run_profile.py --config configs/e2.yaml --pass training --precision fp32
+[profile] 9 runs, experiment e2
+  [1/9] N64_k8_C128_B4_L4_fp32_tra
+    layer 7926.7 us (IQR 122.0); wall 726.2s {'nsys': 9.111489057540894, 'ncu_A_app_bytes': 31.475669860839844, 'ncu_B_kernel_counts': 515.7579865455627} -> components.csv
+  [2/9] N64_k16_C128_B4_L4_fp32_tra
+    layer 17059.1 us (IQR 13.3); wall 787.5s {'nsys': 9.623742580413818, 'ncu_A_app_bytes': 32.60480308532715, 'ncu_B_kernel_counts': 563.4715130329132} -> components.csv
+  [3/9] N64_k32_C128_B4_L4_fp32_tra
+    layer 52292.4 us (IQR 116.7); wall 997.9s {'nsys': 12.99098014831543, 'ncu_A_app_bytes': 37.37364101409912, 'ncu_B_kernel_counts': 726.682776927948} -> components.csv
+  [4/9] N128_k8_C128_B4_L4_fp32_tra
+    layer 22110.9 us (IQR 76.6); wall 741.3s {'nsys': 9.641104221343994, 'ncu_A_app_bytes': 31.44441795349121, 'ncu_B_kernel_counts': 527.8675479888916} -> components.csv
+  [5/9] N128_k16_C128_B4_L4_fp32_tra
+    layer 31359.1 us (IQR 56.4); wall 827.5s {'nsys': 10.623425483703613, 'ncu_A_app_bytes': 32.68912696838379, 'ncu_B_kernel_counts': 575.8499982357025} -> components.csv
+  [6/9] N128_k32_C128_B4_L4_fp32_tra
+    layer 66852.5 us (IQR 141.8); wall 1034.8s {'nsys': 14.109442472457886, 'ncu_A_app_bytes': 37.37510538101196, 'ncu_B_kernel_counts': 756.0189807415009} -> components.csv
+  [7/9] N256_k8_C128_B4_L4_fp32_tra
+    layer 77749.4 us (IQR 191.1); wall 775.0s {'nsys': 13.03105616569519, 'ncu_A_app_bytes': 32.59310436248779, 'ncu_B_kernel_counts': 556.0699193477631} -> components.csv
+  [8/9] N256_k16_C128_B4_L4_fp32_tra
+    layer 87013.7 us (IQR 178.4); wall 869.2s {'nsys': 13.74611210823059, 'ncu_A_app_bytes': 33.76669120788574, 'ncu_B_kernel_counts': 616.2012181282043} -> components.csv
+  [9/9] N256_k32_C128_B4_L4_fp32_tra
+    layer 122644.9 us (IQR 169.8); wall 1090.4s {'nsys': 17.252618074417114, 'ncu_A_app_bytes': 38.584293365478516, 'ncu_B_kernel_counts': 802.3554270267487} -> components.csv
+[queue] exit 0 after 130.9 min
+
+[queue] 2026-12-07 08:51:01  job 14/16: scripts/run_profile.py --config configs/e2.yaml --pass training --precision mixed
+[profile] 9 runs, experiment e2
+  [1/9] N64_k8_C128_B4_L4_mixed_tra
+    layer 7869.4 us (IQR 132.2); wall 957.1s {'nsys': 10.222317934036255, 'ncu_A_app_bytes': 37.34714937210083, 'ncu_B_kernel_counts': 682.0577690601349} -> components.csv
+  [2/9] N64_k16_C128_B4_L4_mixed_tra
+    layer 23814.2 us (IQR 13.1); wall 1024.3s {'nsys': 10.965075016021729, 'ncu_A_app_bytes': 38.59580326080322, 'ncu_B_kernel_counts': 737.8515269756317} -> components.csv
+  [3/9] N64_k32_C128_B4_L4_mixed_tra
+    layer 91538.8 us (IQR 134.7); wall 1224.9s {'nsys': 16.11554479598999, 'ncu_A_app_bytes': 44.13339138031006, 'ncu_B_kernel_counts': 894.6959586143494} -> components.csv
+  [4/9] N128_k8_C128_B4_L4_mixed_tra
+    layer 21483.1 us (IQR 36.1); wall 978.9s {'nsys': 10.414094924926758, 'ncu_A_app_bytes': 37.34293603897095, 'ncu_B_kernel_counts': 703.809051990509} -> components.csv
+  [5/9] N128_k16_C128_B4_L4_mixed_tra
+    layer 37397.7 us (IQR 45.4); wall 1041.3s {'nsys': 11.71753215789795, 'ncu_A_app_bytes': 38.49219059944153, 'ncu_B_kernel_counts': 751.6079490184784} -> components.csv
+  [6/9] N128_k32_C128_B4_L4_mixed_tra
+    layer 105044.1 us (IQR 238.9); wall 1295.1s {'nsys': 16.94346523284912, 'ncu_A_app_bytes': 44.405115365982056, 'ncu_B_kernel_counts': 949.4173076152802} -> components.csv
+  [7/9] N256_k8_C128_B4_L4_mixed_tra
+    layer 75112.7 us (IQR 54.0); wall 1021.4s {'nsys': 13.84105134010315, 'ncu_A_app_bytes': 38.56492018699646, 'ncu_B_kernel_counts': 738.7845950126648} -> components.csv
+  [8/9] N256_k16_C128_B4_L4_mixed_tra
+    layer 90920.1 us (IQR 175.9); wall 1103.8s {'nsys': 15.119192600250244, 'ncu_A_app_bytes': 40.9645721912384, 'ncu_B_kernel_counts': 802.2066333293915} -> components.csv
+  [9/9] N256_k32_C128_B4_L4_mixed_tra
+    layer 158326.8 us (IQR 361.3); wall 1387.8s {'nsys': 20.321181535720825, 'ncu_A_app_bytes': 46.762500524520874, 'ncu_B_kernel_counts': 1035.637552022934} -> components.csv
+[queue] exit 0 after 167.3 min
+
+[queue] 2026-12-07 11:38:21  job 15/16: scripts/run_timing.py --config configs/e1.yaml --pass training
+[timing] 12 runs -> E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\e1\timing.csv
+  [1/12] N128_k32_C64_B8_L4_fp32_tra: 30.512 ms (IQR 0.3%, drift +0.3%, peak 1669 MiB)
+  [2/12] N64_k32_C64_B8_L4_fp32_tra: 16.656 ms (IQR 0.3%, drift +0.1%, peak 1353 MiB)
+  [3/12] N256_k32_C64_B8_L4_fp32_tra: 84.128 ms (IQR 0.2%, drift +0.2%, peak 3973 MiB)
+  [4/12] N128_k8_C64_B8_L4_fp32_tra: 19.573 ms (IQR 0.3%, drift +0.1%, peak 845 MiB)
+  [5/12] N128_k16_C64_B8_L4_fp32_tra: 21.815 ms (IQR 0.3%, drift -0.0%, peak 1018 MiB)
+  [6/12] N128_k32_C32_B8_L4_fp32_tra: 12.959 ms (IQR 0.3%, drift +0.1%, peak 628 MiB)
+  [7/12] N128_k32_C128_B8_L4_fp32_tra: 86.861 ms (IQR 0.3%, drift +0.3%, peak 5427 MiB)
+  [8/12] N128_k32_C64_B4_L4_fp32_tra: 21.041 ms (IQR 0.5%, drift +0.2%, peak 1369 MiB)
+  [9/12] N128_k32_C64_B16_L4_fp32_tra: 49.516 ms (IQR 0.2%, drift +0.1%, peak 2462 MiB)
+  [10/12] N128_k32_C64_B64_L4_fp32_tra: 161.860 ms (IQR 0.2%, drift +0.1%, peak 7221 MiB)
+  [11/12] N128_k32_C64_B8_L4_tf32_tra: 30.362 ms (IQR 0.3%, drift +0.1%, peak 1669 MiB)
+  [12/12] N128_k32_C64_B8_L4_mixed_tra: 38.859 ms (IQR 0.2%, drift +0.1%, peak 1724 MiB)
+[queue] exit 0 after 4.2 min
+
+[queue] 2026-12-07 11:42:34  job 16/16: scripts/run_profile.py --config configs/e1.yaml --pass training
+[profile] 12 runs, experiment e1
+  [1/12] N128_k32_C64_B8_L4_fp32_tra
+    layer 30080.7 us (IQR 47.3); wall 827.8s {'nsys': 10.397552967071533, 'ncu_A_app_bytes': 32.75815153121948, 'ncu_B_kernel_counts': 575.3451569080353} -> components.csv
+  [2/12] N64_k32_C64_B8_L4_fp32_tra
+    layer 16170.8 us (IQR 15.0); wall 750.4s {'nsys': 9.425729751586914, 'ncu_A_app_bytes': 26.83190894126892, 'ncu_B_kernel_counts': 538.7052204608917} -> components.csv
+  [3/12] N256_k32_C64_B8_L4_fp32_tra
+    layer 83657.0 us (IQR 120.6); wall 939.4s {'nsys': 13.851622819900513, 'ncu_A_app_bytes': 33.803410053253174, 'ncu_B_kernel_counts': 679.792062997818} -> components.csv
+  [4/12] N128_k8_C64_B8_L4_fp32_tra
+    layer 19085.4 us (IQR 44.6); wall 817.4s {'nsys': 9.593386173248291, 'ncu_A_app_bytes': 35.13768029212952, 'ncu_B_kernel_counts': 596.2869772911072} -> components.csv
+  [5/12] N128_k16_C64_B8_L4_fp32_tra
+    layer 21306.0 us (IQR 68.9); wall 822.0s {'nsys': 9.663318395614624, 'ncu_A_app_bytes': 35.20775604248047, 'ncu_B_kernel_counts': 600.5354199409485} -> components.csv
+  [6/12] N128_k32_C32_B8_L4_fp32_tra
+    layer 12538.7 us (IQR 10.8); wall 780.6s {'nsys': 9.148848056793213, 'ncu_A_app_bytes': 35.11407995223999, 'ncu_B_kernel_counts': 567.3160157203674} -> components.csv
+  [7/12] N128_k32_C128_B8_L4_fp32_tra
+    layer 85672.7 us (IQR 90.2); wall 1172.4s {'nsys': 15.153387784957886, 'ncu_A_app_bytes': 44.71752977371216, 'ncu_B_kernel_counts': 881.3323578834534} -> components.csv
+  [8/12] N128_k32_C64_B4_L4_fp32_tra
+    layer 20561.7 us (IQR 17.0); wall 938.8s {'nsys': 9.906755447387695, 'ncu_A_app_bytes': 37.69742131233215, 'ncu_B_kernel_counts': 649.0863819122314} -> components.csv
+  [9/12] N128_k32_C64_B16_L4_fp32_tra
+    layer 48955.0 us (IQR 126.8); wall 938.4s {'nsys': 11.807501316070557, 'ncu_A_app_bytes': 38.65422773361206, 'ncu_B_kernel_counts': 675.9620015621185} -> components.csv
+  [10/12] N128_k32_C64_B64_L4_fp32_tra
+    layer 161280.3 us (IQR 354.6); wall 1023.1s {'nsys': 18.513920783996582, 'ncu_A_app_bytes': 40.00845146179199, 'ncu_B_kernel_counts': 750.9673688411713} -> components.csv
+  [11/12] N128_k32_C64_B8_L4_tf32_tra
+    layer 29805.7 us (IQR 112.2); wall 826.7s {'nsys': 10.373596429824829, 'ncu_A_app_bytes': 31.764014720916748, 'ncu_B_kernel_counts': 608.1601996421814} -> components.csv
+  [12/12] N128_k32_C64_B8_L4_mixed_tra
+    layer 38183.4 us (IQR 58.1); wall 1184.4s {'nsys': 12.228588581085205, 'ncu_A_app_bytes': 44.700188398361206, 'ncu_B_kernel_counts': 879.3684704303741} -> components.csv
+[queue] exit 0 after 183.8 min
+[queue] all 16 jobs done
+[2026-12-07T14:46:20] DONE (exit 0)

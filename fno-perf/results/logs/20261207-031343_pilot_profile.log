@@ -1,0 +1,7 @@
+[2026-12-07T03:13:46] START pilot_profile
+python scripts/run_profile.py --config configs/pilot.yaml --check-nvtx
+[profile] 1 runs, experiment pilot
+  [1/1] N256_k32_C128_B4_L4_fp32_inf
+    rule-3 kernel-list check: identical
+    layer 35524.5 us (IQR 417.4); wall 328.0s {'nsys': 10.025030136108398, 'nsys_check': 8.217085361480713, 'ncu_A_app_bytes': 21.285038709640503, 'ncu_B_kernel_counts': 216.52046537399292} -> components.csv
+[2026-12-07T03:19:17] DONE (exit 0)

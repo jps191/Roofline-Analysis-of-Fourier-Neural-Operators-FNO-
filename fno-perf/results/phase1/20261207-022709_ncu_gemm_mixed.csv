@@ -1,0 +1,16 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 4408 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Disconnected from process 4408
+==WARNING== No kernels were profiled.
+Available Kernels:
+1. Kernel2
+2. _5x_cudnn_ampere_scudnn_128x128_relu_interior_nn_v1
+3. _5x_cudnn_ampere_scudnn_128x32_relu_interior_nn_v1
+4. computeOffsetsKernel
+5. elementwise_kernel
+6. regular_fft
+7. roll_cuda_kernel
+8. unrolled_elementwise_kernel
+9. vector_fft_c2r
+10. vector_fft_symm_r2c
+11. vectorized_elementwise_kernel

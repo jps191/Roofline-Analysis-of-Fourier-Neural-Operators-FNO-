@@ -1,0 +1,8 @@
+experiment: e4
+description: >
+  Precision x GPU. Covered by E1's precision settings (fp32, tf32, mixed) at the
+  E0 default; this file selects exactly those runs. TF32 is skipped on GPUs
+  without TF32 (compute capability < 8.0) automatically.
+defaults: {N: 128, k: 32, C: 64, B: 8, n_layers: 4, precision: fp32}
+precisions: [fp32, tf32, mixed]
+passes: [inference, training]

@@ -1,0 +1,13 @@
+experiment: e1
+description: >
+  One-factor sweeps from the E0 default (k=32, C=64, B=8, N=128, FP32, 4 layers).
+  B=8 is not in {4,16,64}, so this yields 12 configurations (proposal says 11);
+  approved at Checkpoint 1. Synthetic inputs, random weights.
+defaults: {N: 128, k: 32, C: 64, B: 8, n_layers: 4, precision: fp32}
+one_factor:
+  N: [64, 128, 256]
+  k: [8, 16, 32]
+  C: [32, 64, 128]
+  B: [4, 16, 64]
+  precision: [fp32, tf32, mixed]
+passes: [inference, training]

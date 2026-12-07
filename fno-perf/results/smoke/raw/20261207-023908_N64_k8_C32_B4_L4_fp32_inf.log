@@ -1,0 +1,1818 @@
+$ C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.6.1\target-windows-x64\nsys.exe profile -t cuda,nvtx --capture-range=cudaProfilerApi --capture-range-end=stop --sample=none --cpuctxsw=none -o E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\trace_layer.py --cfg-json {"N": 64, "k": 8, "C": 32, "B": 4, "precision": "fp32", "n_layers": 4, "factorization": null, "rank": 1.0, "use_channel_mlp": true, "fno_skip": "linear", "channel_mlp_skip": "soft-gating", "seed": 0} --pass inference --warmup 10 --nvtx ops --iters 50
+Capture range started in the application.
+Capture range ended in the application.
+Generating 'C:\Users\Collin Reisman\AppData\Local\nsys-Collin_Reisman\nsys-report-37b5.qdstrm'
+Processing events...
+
+[1/1] [0%                          ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [0%                          ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [1%                          ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [===22%                      ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [======35%                   ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [====================85%     ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [========================98% ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [========================99% ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [========================100%] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+[1/1] [========================100%] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+Generated:
+	E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+
+
+[exit 0, 6.7s]
+
+$ C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.6.1\target-windows-x64\nsys.exe export --type sqlite -o E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.sqlite E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys.nsys-rep
+Processing 14524 events: 
+
+
+[1%                                                                            ]
+[2%                                                                            ]
+[3%                                                                            ]
+[=4%                                                                           ]
+[=5%                                                                           ]
+[==6%                                                                          ]
+[===7%                                                                         ]
+[====8%                                                                        ]
+[=====9%                                                                       ]
+[====10%                                                                       ]
+[=====11%                                                                      ]
+[======12%                                                                     ]
+[=======13%                                                                    ]
+[=======14%                                                                    ]
+[========15%                                                                   ]
+[=========16%                                                                  ]
+[==========17%                                                                 ]
+[===========18%                                                                ]
+[===========19%                                                                ]
+[============20%                                                               ]
+[=============21%                                                              ]
+[==============22%                                                             ]
+[==============23%                                                             ]
+[===============24%                                                            ]
+[================25%                                                           ]
+[=================26%                                                          ]
+[==================27%                                                         ]
+[==================28%                                                         ]
+[===================29%                                                        ]
+[====================30%                                                       ]
+[=====================31%                                                      ]
+[=====================32%                                                      ]
+[======================33%                                                     ]
+[=======================34%                                                    ]
+[========================35%                                                   ]
+[=========================36%                                                  ]
+[=========================37%                                                  ]
+[==========================38%                                                 ]
+[===========================39%                                                ]
+[============================40%                                               ]
+[============================41%                                               ]
+[=============================42%                                              ]
+[==============================43%                                             ]
+[===============================44%                                            ]
+[================================45%                                           ]
+[================================46%                                           ]
+[=================================47%                                          ]
+[==================================48%                                         ]
+[===================================49%                                        ]
+[====================================50%                                       ]
+[====================================51%                                       ]
+[=====================================52%                                      ]
+[======================================53%                                     ]
+[=======================================54%                                    ]
+[=======================================55%                                    ]
+[========================================56%                                   ]
+[=========================================57%                                  ]
+[==========================================58%                                 ]
+[===========================================59%                                ]
+[===========================================60%                                ]
+[============================================61%                               ]
+[=============================================62%                              ]
+[==============================================63%                             ]
+[==============================================64%                             ]
+[===============================================65%                            ]
+[================================================66%                           ]
+[=================================================67%                          ]
+[==================================================68%                         ]
+[==================================================69%                         ]
+[===================================================70%                        ]
+[====================================================71%                       ]
+[=====================================================72%                      ]
+[=====================================================73%                      ]
+[======================================================74%                     ]
+[=======================================================75%                    ]
+[========================================================76%                   ]
+[=========================================================77%                  ]
+[=========================================================78%                  ]
+[==========================================================79%                 ]
+[===========================================================80%                ]
+[============================================================81%               ]
+[============================================================82%               ]
+[=============================================================83%              ]
+[==============================================================84%             ]
+[===============================================================85%            ]
+[================================================================86%           ]
+[================================================================87%           ]
+[=================================================================88%          ]
+[==================================================================89%         ]
+[===================================================================90%        ]
+[===================================================================91%        ]
+[====================================================================92%       ]
+[=====================================================================93%      ]
+[======================================================================94%     ]
+[=======================================================================95%    ]
+[=======================================================================96%    ]
+[========================================================================97%   ]
+[=========================================================================98%  ]
+[==========================================================================99% ]
+[==========================================================================100%]
+
+[exit 0, 0.1s]
+
+$ C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.6.1\target-windows-x64\nsys.exe profile -t cuda --capture-range=cudaProfilerApi --capture-range-end=stop --sample=none --cpuctxsw=none -o E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\trace_layer.py --cfg-json {"N": 64, "k": 8, "C": 32, "B": 4, "precision": "fp32", "n_layers": 4, "factorization": null, "rank": 1.0, "use_channel_mlp": true, "fno_skip": "linear", "channel_mlp_skip": "soft-gating", "seed": 0} --pass inference --warmup 10 --nvtx none --iters 1
+Capture range started in the application.
+Capture range ended in the application.
+Generating 'C:\Users\Collin Reisman\AppData\Local\nsys-Collin_Reisman\nsys-report-885e.qdstrm'
+Processing events...
+
+[1/1] [0%                          ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [0%                          ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [1%                          ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [======34%                   ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [======35%                   ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [====================85%     ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [========================98% ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [========================99% ] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [========================100%] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+[1/1] [========================100%] 20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+Generated:
+	E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+
+
+[exit 0, 6.7s]
+
+$ C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.6.1\target-windows-x64\nsys.exe export --type sqlite -o E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.sqlite E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_nsys_nonvtx.nsys-rep
+Processing 261 events: 
+
+
+[1%                                                                            ]
+[2%                                                                            ]
+[3%                                                                            ]
+[=4%                                                                           ]
+[=5%                                                                           ]
+[==6%                                                                          ]
+[===7%                                                                         ]
+[====8%                                                                        ]
+[=====9%                                                                       ]
+[====10%                                                                       ]
+[=====11%                                                                      ]
+[======12%                                                                     ]
+[=======13%                                                                    ]
+[=======14%                                                                    ]
+[========15%                                                                   ]
+[=========16%                                                                  ]
+[==========17%                                                                 ]
+[===========18%                                                                ]
+[===========19%                                                                ]
+[============20%                                                               ]
+[=============21%                                                              ]
+[==============22%                                                             ]
+[==============23%                                                             ]
+[===============24%                                                            ]
+[================25%                                                           ]
+[=================26%                                                          ]
+[==================27%                                                         ]
+[==================28%                                                         ]
+[===================29%                                                        ]
+[====================30%                                                       ]
+[=====================31%                                                      ]
+[=====================32%                                                      ]
+[======================33%                                                     ]
+[=======================34%                                                    ]
+[========================35%                                                   ]
+[=========================36%                                                  ]
+[=========================37%                                                  ]
+[==========================38%                                                 ]
+[===========================39%                                                ]
+[============================40%                                               ]
+[============================41%                                               ]
+[=============================42%                                              ]
+[==============================43%                                             ]
+[===============================44%                                            ]
+[================================45%                                           ]
+[================================46%                                           ]
+[=================================47%                                          ]
+[==================================48%                                         ]
+[===================================49%                                        ]
+[====================================50%                                       ]
+[====================================51%                                       ]
+[=====================================52%                                      ]
+[======================================53%                                     ]
+[=======================================54%                                    ]
+[=======================================55%                                    ]
+[========================================56%                                   ]
+[=========================================57%                                  ]
+[==========================================58%                                 ]
+[===========================================59%                                ]
+[===========================================60%                                ]
+[============================================61%                               ]
+[=============================================62%                              ]
+[==============================================63%                             ]
+[==============================================64%                             ]
+[===============================================65%                            ]
+[================================================66%                           ]
+[=================================================67%                          ]
+[==================================================68%                         ]
+[==================================================69%                         ]
+[===================================================70%                        ]
+[====================================================71%                       ]
+[=====================================================72%                      ]
+[=====================================================73%                      ]
+[======================================================74%                     ]
+[=======================================================75%                    ]
+[========================================================76%                   ]
+[=========================================================77%                  ]
+[=========================================================78%                  ]
+[==========================================================79%                 ]
+[===========================================================80%                ]
+[============================================================81%               ]
+[============================================================82%               ]
+[=============================================================83%              ]
+[==============================================================84%             ]
+[===============================================================85%            ]
+[================================================================86%           ]
+[================================================================87%           ]
+[=================================================================88%          ]
+[==================================================================89%         ]
+[===================================================================90%        ]
+[===================================================================91%        ]
+[====================================================================92%       ]
+[=====================================================================93%      ]
+[======================================================================94%     ]
+[=======================================================================95%    ]
+[=======================================================================96%    ]
+[========================================================================97%   ]
+[=========================================================================98%  ]
+[==========================================================================99% ]
+[==========================================================================100%]
+
+[exit 0, 0.0s]
+
+$ C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.4.0\target\windows-desktop-win7-x64\ncu.exe --profile-from-start off --cache-control none --replay-mode application --clock-control base --section SpeedOfLight --section SpeedOfLight_HierarchicalSingleRooflineChart --section SpeedOfLight_HierarchicalHalfRooflineChart --section SpeedOfLight_HierarchicalTensorRooflineChart --metrics gpu__time_duration.sum,dram__bytes_read.sum,dram__bytes_write.sum,lts__t_bytes.sum,smsp__sass_thread_inst_executed_op_fadd_pred_on.sum,smsp__sass_thread_inst_executed_op_fmul_pred_on.sum,smsp__sass_thread_inst_executed_op_ffma_pred_on.sum,smsp__sass_thread_inst_executed_op_dadd_pred_on.sum,smsp__sass_thread_inst_executed_op_dmul_pred_on.sum,smsp__sass_thread_inst_executed_op_dfma_pred_on.sum,smsp__sass_thread_inst_executed_op_hadd_pred_on.sum,smsp__sass_thread_inst_executed_op_hmul_pred_on.sum,smsp__sass_thread_inst_executed_op_hfma_pred_on.sum,sm__inst_executed_pipe_tensor_op_hmma.sum,sm__ops_path_tensor_src_tf32_dst_fp32.sum,sm__ops_path_tensor_src_fp16_dst_fp32.sum,sm__ops_path_tensor_src_fp16_dst_fp16.sum,sm__throughput.avg.pct_of_peak_sustained_elapsed,gpu__compute_memory_throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,lts__throughput.avg.pct_of_peak_sustained_elapsed -o E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_ncu C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\scripts\trace_layer.py --cfg-json {"N": 64, "k": 8, "C": 32, "B": 4, "precision": "fp32", "n_layers": 4, "factorization": null, "rank": 1.0, "use_channel_mlp": true, "fno_skip": "linear", "channel_mlp_skip": "soft-gating", "seed": 0} --pass inference --warmup 10 --nvtx none --iters 1
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 27516 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 1
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 1
+==PROF== Profiling "regular_fft" - 3: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 1
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 1
+==PROF== Profiling "regular_fft" - 12: Application replay pass 1
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 1
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 1
+==PROF== Profiling "regular_fft" - 27: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 1
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 1
+==PROF== Profiling "regular_fft" - 36: Application replay pass 1
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 1
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 1
+==PROF== Profiling "regular_fft" - 51: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 1
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 1
+==PROF== Profiling "regular_fft" - 60: Application replay pass 1
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 1
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 1
+==PROF== Profiling "regular_fft" - 75: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 1
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 1
+==PROF== Profiling "regular_fft" - 84: Application replay pass 1
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 1
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 27516
+==PROF== Connected to process 13732 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 2
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 2
+==PROF== Profiling "regular_fft" - 3: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 2
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 2
+==PROF== Profiling "regular_fft" - 12: Application replay pass 2
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 2
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 2
+==PROF== Profiling "regular_fft" - 27: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 2
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 2
+==PROF== Profiling "regular_fft" - 36: Application replay pass 2
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 2
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 2
+==PROF== Profiling "regular_fft" - 51: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 2
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 2
+==PROF== Profiling "regular_fft" - 60: Application replay pass 2
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 2
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 2
+==PROF== Profiling "regular_fft" - 75: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 2
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 2
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 2
+==PROF== Profiling "regular_fft" - 84: Application replay pass 2
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 2
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 2
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 2
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 2
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 13732
+==PROF== Connected to process 16208 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 3
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 3
+==PROF== Profiling "regular_fft" - 3: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 3
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 3
+==PROF== Profiling "regular_fft" - 12: Application replay pass 3
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 3
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 3
+==PROF== Profiling "regular_fft" - 27: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 3
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 3
+==PROF== Profiling "regular_fft" - 36: Application replay pass 3
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 3
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 3
+==PROF== Profiling "regular_fft" - 51: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 3
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 3
+==PROF== Profiling "regular_fft" - 60: Application replay pass 3
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 3
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 3
+==PROF== Profiling "regular_fft" - 75: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 3
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 3
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 3
+==PROF== Profiling "regular_fft" - 84: Application replay pass 3
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 3
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 3
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 3
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 3
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 16208
+==PROF== Connected to process 10552 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 4
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 4
+==PROF== Profiling "regular_fft" - 3: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 4
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 4
+==PROF== Profiling "regular_fft" - 12: Application replay pass 4
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 4
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 4
+==PROF== Profiling "regular_fft" - 27: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 4
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 4
+==PROF== Profiling "regular_fft" - 36: Application replay pass 4
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 4
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 4
+==PROF== Profiling "regular_fft" - 51: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 4
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 4
+==PROF== Profiling "regular_fft" - 60: Application replay pass 4
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 4
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 4
+==PROF== Profiling "regular_fft" - 75: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 4
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 4
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 4
+==PROF== Profiling "regular_fft" - 84: Application replay pass 4
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 4
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 4
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 4
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 4
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 10552
+==PROF== Connected to process 28128 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 5
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 5
+==PROF== Profiling "regular_fft" - 3: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 5
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 5
+==PROF== Profiling "regular_fft" - 12: Application replay pass 5
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 5
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 5
+==PROF== Profiling "regular_fft" - 27: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 5
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 5
+==PROF== Profiling "regular_fft" - 36: Application replay pass 5
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 5
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 5
+==PROF== Profiling "regular_fft" - 51: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 5
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 5
+==PROF== Profiling "regular_fft" - 60: Application replay pass 5
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 5
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 5
+==PROF== Profiling "regular_fft" - 75: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 5
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 5
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 5
+==PROF== Profiling "regular_fft" - 84: Application replay pass 5
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 5
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 5
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 5
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 5
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 28128
+==PROF== Connected to process 20612 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 6
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 6
+==PROF== Profiling "regular_fft" - 3: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 6
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 6
+==PROF== Profiling "regular_fft" - 12: Application replay pass 6
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 6
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 6
+==PROF== Profiling "regular_fft" - 27: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 6
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 6
+==PROF== Profiling "regular_fft" - 36: Application replay pass 6
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 6
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 6
+==PROF== Profiling "regular_fft" - 51: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 6
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 6
+==PROF== Profiling "regular_fft" - 60: Application replay pass 6
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 6
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 6
+==PROF== Profiling "regular_fft" - 75: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 6
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 6
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 6
+==PROF== Profiling "regular_fft" - 84: Application replay pass 6
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 6
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 6
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 6
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 6
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 20612
+==PROF== Connected to process 28304 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 7
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 7
+==PROF== Profiling "regular_fft" - 3: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 7
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 7
+==PROF== Profiling "regular_fft" - 12: Application replay pass 7
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 7
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 7
+==PROF== Profiling "regular_fft" - 27: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 7
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 7
+==PROF== Profiling "regular_fft" - 36: Application replay pass 7
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 7
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 7
+==PROF== Profiling "regular_fft" - 51: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 7
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 7
+==PROF== Profiling "regular_fft" - 60: Application replay pass 7
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 7
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 7
+==PROF== Profiling "regular_fft" - 75: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 7
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 7
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 7
+==PROF== Profiling "regular_fft" - 84: Application replay pass 7
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 7
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 7
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 7
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 7
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 28304
+==PROF== Connected to process 7736 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 8
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 8
+==PROF== Profiling "regular_fft" - 3: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 8
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 8
+==PROF== Profiling "regular_fft" - 12: Application replay pass 8
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 8
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 8
+==PROF== Profiling "regular_fft" - 27: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 8
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 8
+==PROF== Profiling "regular_fft" - 36: Application replay pass 8
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 8
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 8
+==PROF== Profiling "regular_fft" - 51: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 8
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 8
+==PROF== Profiling "regular_fft" - 60: Application replay pass 8
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 8
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 8
+==PROF== Profiling "regular_fft" - 75: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 8
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 8
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 8
+==PROF== Profiling "regular_fft" - 84: Application replay pass 8
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 8
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 8
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 8
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 8
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 7736
+==PROF== Connected to process 31480 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 9
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 9
+==PROF== Profiling "regular_fft" - 3: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 9
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 9
+==PROF== Profiling "regular_fft" - 12: Application replay pass 9
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 9
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 9
+==PROF== Profiling "regular_fft" - 27: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 9
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 9
+==PROF== Profiling "regular_fft" - 36: Application replay pass 9
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 9
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 9
+==PROF== Profiling "regular_fft" - 51: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 9
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 9
+==PROF== Profiling "regular_fft" - 60: Application replay pass 9
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 9
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 9
+==PROF== Profiling "regular_fft" - 75: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 9
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 9
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 9
+==PROF== Profiling "regular_fft" - 84: Application replay pass 9
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 9
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 9
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 9
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 9
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 31480
+==PROF== Connected to process 16104 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 10
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 10
+==PROF== Profiling "regular_fft" - 3: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 10
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 10
+==PROF== Profiling "regular_fft" - 12: Application replay pass 10
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 10
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 10
+==PROF== Profiling "regular_fft" - 27: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 10
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 10
+==PROF== Profiling "regular_fft" - 36: Application replay pass 10
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 10
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 10
+==PROF== Profiling "regular_fft" - 51: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 10
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 10
+==PROF== Profiling "regular_fft" - 60: Application replay pass 10
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 10
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 10
+==PROF== Profiling "regular_fft" - 75: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 10
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 10
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 10
+==PROF== Profiling "regular_fft" - 84: Application replay pass 10
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 10
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 10
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 10
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 10
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 16104
+==PROF== Connected to process 1716 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 11
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 11
+==PROF== Profiling "regular_fft" - 3: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 11
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 11
+==PROF== Profiling "regular_fft" - 12: Application replay pass 11
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 11
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 11
+==PROF== Profiling "regular_fft" - 27: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 11
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 11
+==PROF== Profiling "regular_fft" - 36: Application replay pass 11
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 11
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 11
+==PROF== Profiling "regular_fft" - 51: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 11
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 11
+==PROF== Profiling "regular_fft" - 60: Application replay pass 11
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 11
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 11
+==PROF== Profiling "regular_fft" - 75: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 11
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 11
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 11
+==PROF== Profiling "regular_fft" - 84: Application replay pass 11
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 11
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 11
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 11
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 11
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 1716
+==PROF== Connected to process 28752 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 12
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 12
+==PROF== Profiling "regular_fft" - 3: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 12
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 12
+==PROF== Profiling "regular_fft" - 12: Application replay pass 12
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 12
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 12
+==PROF== Profiling "regular_fft" - 27: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 12
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 12
+==PROF== Profiling "regular_fft" - 36: Application replay pass 12
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 12
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 12
+==PROF== Profiling "regular_fft" - 51: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 12
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 12
+==PROF== Profiling "regular_fft" - 60: Application replay pass 12
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 12
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 12
+==PROF== Profiling "regular_fft" - 75: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 12
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 12
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 12
+==PROF== Profiling "regular_fft" - 84: Application replay pass 12
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 12
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 12
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 12
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 12
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 28752
+==PROF== Connected to process 21696 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 13
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 13
+==PROF== Profiling "regular_fft" - 3: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 13
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 13
+==PROF== Profiling "regular_fft" - 12: Application replay pass 13
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 13
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 13
+==PROF== Profiling "regular_fft" - 27: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 13
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 13
+==PROF== Profiling "regular_fft" - 36: Application replay pass 13
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 13
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 13
+==PROF== Profiling "regular_fft" - 51: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 13
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 13
+==PROF== Profiling "regular_fft" - 60: Application replay pass 13
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 13
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 13
+==PROF== Profiling "regular_fft" - 75: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 13
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 13
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 13
+==PROF== Profiling "regular_fft" - 84: Application replay pass 13
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 13
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 13
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 13
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 13
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 21696
+==PROF== Connected to process 10472 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 14
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 14
+==PROF== Profiling "regular_fft" - 3: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 14
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 14
+==PROF== Profiling "regular_fft" - 12: Application replay pass 14
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 14
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 14
+==PROF== Profiling "regular_fft" - 27: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 14
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 14
+==PROF== Profiling "regular_fft" - 36: Application replay pass 14
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 14
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 14
+==PROF== Profiling "regular_fft" - 51: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 14
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 14
+==PROF== Profiling "regular_fft" - 60: Application replay pass 14
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 14
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 14
+==PROF== Profiling "regular_fft" - 75: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 14
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 14
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 14
+==PROF== Profiling "regular_fft" - 84: Application replay pass 14
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 14
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 14
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 14
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 14
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 10472
+==PROF== Connected to process 20688 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 15
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 15
+==PROF== Profiling "regular_fft" - 3: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 15
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 15
+==PROF== Profiling "regular_fft" - 12: Application replay pass 15
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 15
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 15
+==PROF== Profiling "regular_fft" - 27: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 15
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 15
+==PROF== Profiling "regular_fft" - 36: Application replay pass 15
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 15
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 15
+==PROF== Profiling "regular_fft" - 51: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 15
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 15
+==PROF== Profiling "regular_fft" - 60: Application replay pass 15
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 15
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 15
+==PROF== Profiling "regular_fft" - 75: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 15
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 15
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 15
+==PROF== Profiling "regular_fft" - 84: Application replay pass 15
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 15
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 15
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 15
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 15
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 20688
+==PROF== Connected to process 8512 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "implicit_convolve_sgemm" - 0: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 1: Application replay pass 16
+==PROF== Profiling "vector_fft_r2c" - 2: Application replay pass 16
+==PROF== Profiling "regular_fft" - 3: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 4: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 5: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 6: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 7: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 16
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 9: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 10: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 11: Application replay pass 16
+==PROF== Profiling "regular_fft" - 12: Application replay pass 16
+==PROF== Profiling "vector_fft_c2r" - 13: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 14: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 15: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 20: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 21: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 22: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 24: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 25: Application replay pass 16
+==PROF== Profiling "vector_fft_r2c" - 26: Application replay pass 16
+==PROF== Profiling "regular_fft" - 27: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 28: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 29: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 30: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 31: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 32: Application replay pass 16
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 33: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 34: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 35: Application replay pass 16
+==PROF== Profiling "regular_fft" - 36: Application replay pass 16
+==PROF== Profiling "vector_fft_c2r" - 37: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 38: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 39: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 40: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 41: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 42: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 43: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 44: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 45: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 46: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 47: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 48: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 49: Application replay pass 16
+==PROF== Profiling "vector_fft_r2c" - 50: Application replay pass 16
+==PROF== Profiling "regular_fft" - 51: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 52: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 53: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 54: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 55: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 56: Application replay pass 16
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 57: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 58: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 59: Application replay pass 16
+==PROF== Profiling "regular_fft" - 60: Application replay pass 16
+==PROF== Profiling "vector_fft_c2r" - 61: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 62: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 63: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 64: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 65: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 66: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 67: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 68: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 69: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 70: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 71: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 72: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 73: Application replay pass 16
+==PROF== Profiling "vector_fft_r2c" - 74: Application replay pass 16
+==PROF== Profiling "regular_fft" - 75: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 76: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 77: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 78: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 79: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 80: Application replay pass 16
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 81: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 82: Application replay pass 16
+==PROF== Profiling "roll_cuda_kernel" - 83: Application replay pass 16
+==PROF== Profiling "regular_fft" - 84: Application replay pass 16
+==PROF== Profiling "vector_fft_c2r" - 85: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 86: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 87: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 88: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 89: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 90: Application replay pass 16
+==PROF== Profiling "implicit_convolve_sgemm" - 91: Application replay pass 16
+==PROF== Profiling "elementwise_kernel" - 92: Application replay pass 16
+==PROF== Profiling "vectorized_elementwise_kernel" - 93: Application replay pass 16
+[trace_layer] done {'N': 64, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 4, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 8512
+==PROF== Creating report from application replay data: 0%.....................100%
+==PROF== Report: E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\smoke\raw\20261207-023908_N64_k8_C32_B4_L4_fp32_inf_ncu.ncu-repz
+
+
+[exit 0, 485.7s]
+

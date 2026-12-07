@@ -1,0 +1,7 @@
+precision,pass,k,C,B,definition,N_values,ratios,nstar_pred_fp32,nstar_pred_proposal,control_row
+fp32,inference,8,128,4,h1:FFT / h1:C,64,1.075,49.47726750741192,49.47726750741192,True
+fp32,inference,16,128,4,h1:FFT / h1:C,64,0.2076,96.16652224137046,96.16652224137046,False
+fp32,inference,8,128,4,h1:FFT_kernels_only / h1:C_gemm_only,64,2.331,49.47726750741192,49.47726750741192,True
+fp32,inference,16,128,4,h1:FFT_kernels_only / h1:C_gemm_only,64,0.3752,96.16652224137046,96.16652224137046,False
+fp32,inference,8,128,4,h1:FFT / h1:C_gemm_only,64,3.407,49.47726750741192,49.47726750741192,True
+fp32,inference,16,128,4,h1:FFT / h1:C_gemm_only,64,0.5489,96.16652224137046,96.16652224137046,False

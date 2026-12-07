@@ -1,0 +1,30 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 28956 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "computeOffsetsKernel" - 0: Application replay pass 1
+==PROF== Profiling "_5x_cudnn_ampere_scudnn_128x3..." - 1: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 2: Application replay pass 1
+==PROF== Profiling "vector_fft_symm_r2c" - 3: Application replay pass 1
+==PROF== Profiling "regular_fft" - 4: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 5: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 6: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 7: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 8: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 9: Application replay pass 1
+==PROF== Profiling "ampere_cgemm_32x32_nn" - 10: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 11: Application replay pass 1
+==PROF== Profiling "roll_cuda_kernel" - 12: Application replay pass 1
+==PROF== Profiling "regular_fft" - 13: Application replay pass 1
+==PROF== Profiling "vector_fft_symm_c2r" - 14: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 15: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: Application replay pass 1
+==PROF== Profiling "implicit_convolve_sgemm" - 17: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 18: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 19: Application replay pass 1
+==PROF== Profiling "computeOffsetsKernel" - 20: Application replay pass 1
+==PROF== Profiling "_5x_cudnn_ampere_scudnn_128x3..." - 21: Application replay pass 1
+==PROF== Profiling "elementwise_kernel" - 22: Application replay pass 1
+==PROF== Profiling "vectorized_elementwise_kernel" - 23: Application replay pass 1
+[trace_layer] done {'N': 128, 'k': 8, 'C': 32, 'B': 4, 'precision': 'fp32', 'n_layers': 1, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 28956
+==PROF== Creating report from application replay data: 0%..............100%
+==PROF== Report: E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\phase2_replaytest\20261207-025231_C32_app_bytes.ncu-repz

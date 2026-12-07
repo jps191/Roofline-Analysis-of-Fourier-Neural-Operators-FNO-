@@ -1,0 +1,5 @@
+experiment: smoke
+description: Harness check for mixed precision and TF32 attribution (nsys only).
+defaults: {N: 128, k: 16, C: 64, B: 4, n_layers: 1}
+precisions: [mixed, tf32]
+passes: [inference, training]

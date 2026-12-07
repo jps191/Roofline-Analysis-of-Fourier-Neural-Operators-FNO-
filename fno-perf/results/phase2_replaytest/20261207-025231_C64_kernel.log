@@ -1,0 +1,30 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 13912 (C:\Users\Collin Reisman\miniconda3\envs\fno-hpc\python.exe)
+==PROF== Profiling "computeOffsetsKernel" - 0: 0%....50%....100% - 16 passes
+==PROF== Profiling "_5x_cudnn_ampere_scudnn_128x1..." - 1: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 2: 0%....50%....100% - 16 passes
+==PROF== Profiling "vector_fft_symm_r2c" - 3: 0%....50%....100% - 16 passes
+==PROF== Profiling "regular_fft" - 4: 0%....50%....100% - 16 passes
+==PROF== Profiling "vectorized_elementwise_kernel" - 5: 0%....50%....100% - 16 passes
+==PROF== Profiling "roll_cuda_kernel" - 6: 0%....50%....100% - 16 passes
+==PROF== Profiling "vectorized_elementwise_kernel" - 7: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 8: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 9: 0%....50%....100% - 16 passes
+==PROF== Profiling "ampere_cgemm_64x32_nn" - 10: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 11: 0%....50%....100% - 16 passes
+==PROF== Profiling "roll_cuda_kernel" - 12: 0%....50%....100% - 16 passes
+==PROF== Profiling "regular_fft" - 13: 0%....50%....100% - 16 passes
+==PROF== Profiling "vector_fft_symm_c2r" - 14: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 15: 0%....50%....100% - 16 passes
+==PROF== Profiling "vectorized_elementwise_kernel" - 16: 0%....50%....100% - 16 passes
+==PROF== Profiling "computeOffsetsKernel" - 17: 0%....50%....100% - 16 passes
+==PROF== Profiling "_5x_cudnn_ampere_scudnn_128x3..." - 18: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 19: 0%....50%....100% - 16 passes
+==PROF== Profiling "vectorized_elementwise_kernel" - 20: 0%....50%....100% - 16 passes
+==PROF== Profiling "computeOffsetsKernel" - 21: 0%....50%....100% - 16 passes
+==PROF== Profiling "_5x_cudnn_ampere_scudnn_128x3..." - 22: 0%....50%....100% - 16 passes
+==PROF== Profiling "elementwise_kernel" - 23: 0%....50%....100% - 16 passes
+==PROF== Profiling "vectorized_elementwise_kernel" - 24: 0%....50%....100% - 16 passes
+[trace_layer] done {'N': 128, 'k': 8, 'C': 64, 'B': 4, 'precision': 'fp32', 'n_layers': 1, 'factorization': None, 'rank': 1.0, 'use_channel_mlp': True, 'fno_skip': 'linear', 'channel_mlp_skip': 'soft-gating', 'seed': 0, 'n_modes': '16x16', 'M': 144} pass=inference nvtx=none
+==PROF== Disconnected from process 13912
+==PROF== Report: E:\GitHub\Roofline-Analysis-of-Fourier-Neural-Operators-FNO-\fno-perf\results\phase2_replaytest\20261207-025231_C64_kernel_full.ncu-repz

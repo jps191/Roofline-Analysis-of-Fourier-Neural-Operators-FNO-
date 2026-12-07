@@ -1,0 +1,9 @@
+fig1_runtime_share_e2_inference_fp32
+fig1_runtime_share_e2_inference_mixed
+fig1_runtime_share_e3_inference
+fig2_hroofline_e2_inference_fp32
+fig2_hroofline_e2_inference_mixed
+fig2_hroofline_e3_inference_fp32
+fig3_h1_fp32
+fig3_h1_mixed
+fig4_h2_amplification

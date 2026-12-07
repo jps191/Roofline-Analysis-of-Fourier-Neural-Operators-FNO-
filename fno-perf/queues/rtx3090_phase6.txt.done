@@ -1,0 +1,17 @@
+2026-12-07T03:27:27	0	scripts/run_timing.py --config configs/e2.yaml --pass inference	190s
+2026-12-07T04:13:02	0	scripts/run_profile.py --config configs/e2.yaml --pass inference --precision fp32 --check-nvtx	2734s
+2026-12-07T05:08:06	0	scripts/run_profile.py --config configs/e2.yaml --pass inference --precision mixed --check-nvtx	3304s
+2026-12-07T05:08:31	0	scripts/run_timing.py --config configs/e3.yaml	25s
+2026-12-07T05:28:15	0	scripts/run_profile.py --config configs/e3.yaml --check-nvtx	1184s
+2026-12-07T05:30:08	0	scripts/run_timing.py --config configs/e1.yaml --pass inference	113s
+2026-12-07T06:30:53	0	scripts/run_profile.py --config configs/e1.yaml --pass inference --check-nvtx	3645s
+2026-12-07T06:31:04	0	scripts/run_e0.py --precision fp32 --data-root E:/data/navier_stokes	11s
+2026-12-07T06:31:17	0	scripts/run_e0.py --precision mixed --data-root E:/data/navier_stokes	13s
+2026-12-07T06:32:07	1	scripts/run_e0.py --precision fp32 --factorization cp --data-root E:/data/navier_stokes	50s
+2026-12-07T06:32:07	SKIP	scripts/run_e0.py --precision fp32 --factorization cp --data-root E:/data/navier_stokes	failed
+2026-12-07T06:39:56	0	scripts/run_timing.py --config configs/e2.yaml --pass training	469s
+2026-12-07T06:40:07	0	scripts/run_e0.py --precision fp32 --factorization cp --rank 0.1 --data-root E:/data/navier_stokes	11s
+2026-12-07T08:51:01	0	scripts/run_profile.py --config configs/e2.yaml --pass training --precision fp32	7854s
+2026-12-07T11:38:21	0	scripts/run_profile.py --config configs/e2.yaml --pass training --precision mixed	10040s
+2026-12-07T11:42:34	0	scripts/run_timing.py --config configs/e1.yaml --pass training	253s
+2026-12-07T14:46:20	0	scripts/run_profile.py --config configs/e1.yaml --pass training	11026s
